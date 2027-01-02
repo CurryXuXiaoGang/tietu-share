@@ -1,6 +1,6 @@
-My Helper Went Offline. Help.
+I Lost $13.5B. Now They Want a New Boss.
 
-I hired a sweeper. He went offline halfway, and the whole house followed. Turns out sweeping means bending over.
-If your AI drops, can you still do the work? (A comic, all made up.)
+I lost $13.5 billion in a quarter, so my investors started talking about a new face.
+If your AI burned cash like this, who would you swap first: the boss or the helpers? (Comic bit; the story is made up.)
 
-#AINews #RobotVacuum #SmartHome #DevHumor #TheBossDiaries
+#AINews #OpenAI #Altman #DevHumor #TheBossDiaries

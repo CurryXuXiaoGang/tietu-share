@@ -1,13 +1,13 @@
-My Helper Went Offline. Help.
+I Lost $13.5B. Now They Want a New Boss.
 
-On New Year's Day, several users in China said their Ecovacs robot vacuums went offline, and some said the buttons on the robot did nothing either. IT之家 (ITHome) reported that evening that devices were coming back. The official tip: put it where the signal is good, power it off and on, and wait two minutes.
+Today's big story: the Financial Times reports that OpenAI is pushing toward an IPO in the first half of 2027, while some investors have privately discussed replacing CEO Sam Altman, with co-founder and president Greg Brockman seen as the most likely successor. One VC put it bluntly: Sam is not trusted; if the company wants to rebuild trust, it needs a new face.
 
-Yesterday I got assigned to sweep the yard, so today I hired Sweepy. Halfway through, he stopped. I hit him 800 times. Then every other helper dropped too, and the sweeping, cooking and coding were all mine. Sweeping means bending over?
+The books: Q3 revenue was $10 billion, up almost 50% from the previous quarter. But including stock compensation, the operating loss was about $13.5 billion. Over the same period, Anthropic's revenue was about $17 billion with an operating loss of about $567 million. OpenAI's new funding target was cut by $10 billion to around $20 billion, and its valuation target dropped from $1.4 trillion to $1.25 trillion.
 
-When they finally came back, Speedy took one look at me: "Boss, you look off. Try a restart?"
+So the boss threw a party for the revenue and kept calling the loss "investing in the future." Then the owners sent word. He tried to make the books look better overnight, but the door opened first. In walked the new face, wearing the boss's cap and carrying a suitcase: the owners said that with losses like these, they need a fresh face.
 
-If your AI drops, can you still do the work? Tell me below.
+If you were the owner, who would you replace first: the boss or the helpers? Tell me below.
 
-This is a comic. The boss, the helpers and their dialogue are made up, and nothing here was tested. The real-world part comes from news reports.
+This is a comic. The boss, the helpers and their dialogue are made up, and nothing here was tested. The financial figures and leadership talk come from news reports and were not independently verified.
 
-#AINews #RobotVacuum #SmartHome #DevHumor #TheBossDiaries
+#AINews #OpenAI #Altman #DevHumor #TheBossDiaries

@@ -1,10 +1,10 @@
 # Recommended title
 
-My Helper Went Offline. Help.
+I Lost $13.5B. Now They Want a New Boss.
 
 ## Alternatives
 
-- The Boss Diaries 8: All Offline
-- The Sweeper Quit, So I Sweep
+- The Boss Diaries 8: A New Face
+- My Quarterly Loss: $13.5 Billion
 
-#AINews #RobotVacuum #SmartHome #DevHumor #TheBossDiaries
+#AINews #OpenAI #Altman #DevHumor #TheBossDiaries
